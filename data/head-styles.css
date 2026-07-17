@@ -1,0 +1,216 @@
+
+    
+@import url('https://fonts.googleapis.com/css?family=Jost:300,300i,400,400i,500,500i,600,600i,700,700i,800,800i&display=swap');
+			    
+
+          
+			        
+          
+    
+    :root {
+      --font_size: 15px;
+      --font_size_minus1: 14px;
+      --font_size_minus2: 13px;
+      --font_size_minus3: 12px;
+      --font_size_minus4: 11px;
+      --font_size_plus1: 16px;
+      --font_size_plus2: 17px;
+      --font_size_plus3: 18px;
+      --font_size_plus4: 19px;
+      --font_size_plus5: 20px;
+      --font_size_plus6: 21px;
+      --font_size_plus7: 22px;
+      --font_size_plus8: 23px;
+      --font_size_plus9: 24px;
+      --font_size_plus10: 25px;
+      --font_size_plus11: 26px;
+      --font_size_plus12: 27px;
+      --font_size_plus13: 28px;
+      --font_size_plus14: 29px;
+      --font_size_plus16: 31px;
+      --font_size_plus18: 33px;
+      --font_size_plus21: 36px;
+      --font_size_plus22: 37px;
+      --font_size_plus23: 38px;
+      --font_size_plus24: 39px;
+      --font_size_plus29: 44px;
+      --font_size_plus33: 48px;
+
+	  --fonts_name: Jost;
+	  --fonts_name_2: Jost;
+
+      /* Color */
+      --body_bg: #ffffff;
+      --body_color: #000000;
+      --link_color: #ff497c;
+      --link_color_hover: #000000;
+
+      /* Breadcrumb */
+      --breadcrumb_color : #787878;
+      --breadcrumb_text_transform : capitalize;
+
+      /* Header and Title */
+      --page_title_font_size: 20px;
+      --page_title_font_size_minus4: 16px;
+      --page_title_font_size_plus5: 25px;
+      --page_title_color: #202020;
+      --page_title_text_align : left;
+
+      /* Product  */
+      --product_text_transform : none;
+      --product_name_text_align : left;
+      --color_title_pr: #000000;
+      --color_title_pr_hover: #3385f6;
+      --color_vendor : #787878;
+      --sale_text : #ffffff;
+      --bg_sale : #ff497c;
+      --custom_label_text : #000000;
+      --custom_label_bg : #f7c662;
+      --bundle_label_text : #ffffff;
+      --bundle_label_bg : #1e1e1e;
+      --new_label_text : #505050;
+      --new_label_bg : #bbff13;
+      --new_label_border : #bbff13;
+      --sold_out_text : #ffffff;
+      --bg_sold_out : #c1c1c1;
+      --color_price: #000000;
+      --color_price_sale: #ff497c;
+      --color_compare_price: #969696;
+      --color_compare_product: #ffffff;
+      
+        --color_quick_view: #202020;
+        --bg_quick_view: #ffffff;
+      
+      --color_wishlist: #0e0e0e;
+      --bg_wishlist: #f5f5f5;
+      --bg_wishlist_active: #ffe5e5;
+
+
+      /* Button 1 */
+      --background_1: #353a40;
+      --color_1 : #ffffff;
+      --border_1 : #353a40;
+
+      /* Button 2 */
+      --background_2: #ffffff;
+      --color_2 : #000000;
+      --border_2 : #000000;
+
+      /* Button 3 */
+      --background_3: #202020;
+      --color_3 : #ffffff;
+      --border_3 : #202020;
+
+      /* Button Add To Cart */
+      --color_add_to_cart : #fff;
+      --border_add_to_cart : #000;
+      --background_add_to_cart : #000;
+
+      --color_add_to_cart_hover : #000;
+      --border_add_to_cart_hover : #000;
+      --background_add_to_cart_hover : #fff;
+
+
+      /* Button */
+      
+        --button_font_family: Jost;
+      
+      --button_font_size: px;
+      --button_font_weight: ;
+      --button_border_radius: px;
+      --button_border_width: px;
+      --button_border_style: ;
+      --button_text_align: ;
+      --button_text_transform: ;
+      --button_letter_spacing: ;
+      --button_padding_top: px;
+      --button_padding_bottom: px;
+      --button_padding_left: px;
+      --button_padding_right: px;
+
+      
+
+      /* Border Color */
+      --border_widget_title : #e0e0e0;
+      --border_color_1 : #ebebeb;
+      --border_color_2: #e7e7e7;
+      --border_page_title: #eaeaea;
+      --border_input: #cbcbcb;
+      --border_checkbox: #d0d0d0;
+      --border_dropdown: #dadada;
+      --border_bt_sidebar : #f6f6f6;
+      --color_icon_drop: #6b6b6b;
+
+      
+          --color_ipt: #3c3c3c;
+        
+
+      
+      --color_slick_arrow: #000000;
+      --color_border_slick_arrow: #f2e6e2;
+      --color_bg_slick_arrow: #f2e6e2;
+      
+
+      /*color Mobile*/
+
+      --color_menu_mb: #202020;
+      --color_menu_level3: #3c3c3c;
+
+      /* Mixin ================= */
+      
+          --padding_btn: 14px 15px 12px !important;
+          --padding_btn_bundle: 14px 15px 12px;
+          --padding_btn_qv_add_to_cart: 14px 15px 12px;
+          --font_size_btn: var(--font_size);
+          --letter_spacing_btn: 0;
+      
+
+      
+      
+          --color-price-box: var(--color_compare_price);
+      
+
+      --color_review: #fac325;
+      --color_review_empty: #cccccc;
+
+      --border-product-image: #e6e6e6;
+
+      
+      --border-radius-17: 17px;
+      --border-radius-50: 50%;
+      
+    }
+
+
+
+        #shopify-buyer-consent {
+  margin-top: 1em;
+  display: inline-block;
+  width: 100%;
+}
+
+#shopify-buyer-consent.hidden {
+  display: none;
+}
+
+#shopify-subscription-policy-button {
+  background: none;
+  border: none;
+  padding: 0;
+  text-decoration: underline;
+  font-size: inherit;
+  cursor: pointer;
+}
+
+#shopify-subscription-policy-button::before {
+  box-shadow: none;
+}
+
+      
+
+
+    .wishlist {
+      display: none !important;
+    }
+
+  
