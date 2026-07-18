@@ -3,9 +3,8 @@ import { readFragment } from "@/lib/fragment";
 export default function Header() {
   const html = readFragment("header.html");
   return (
-    <header
-      className="site-header header-parallax style_header_2"
-      role="banner"
+    <div
+      className="wrapper-header wrapper_header_parallax"
       dangerouslySetInnerHTML={{ __html: html }}
     />
   );

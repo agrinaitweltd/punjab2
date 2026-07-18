@@ -73,17 +73,27 @@ const headStyles = $("head > style")
   .join("\n\n");
 fs.writeFileSync(path.join(OUT, "extracted", "head-styles.css"), headStyles);
 
-const header = $("header.site-header").first();
-const footer = $("footer.site-footer").first();
+// The header and footer are each a "shopify-section" that carries a
+// section-scoped <style> block as a SIBLING before the header/footer tag,
+// plus (for the header) an outer wrapper div whose class is targeted by
+// CSS selectors (e.g. `.wrapper_header_parallax .header-parallax...`).
+// Grabbing just <header>/<footer> innerHTML drops both of those, which
+// silently breaks the layout (missing float/flex rules + colors) while
+// still "looking" like it extracted fine. Capture the whole wrapper.
+const headerWrapper = $("div.wrapper-header").first();
+const footerSection = $("div.shopify-section")
+  .filter((_, el) => $(el).find("footer.site-footer").length > 0)
+  .first();
 const main = $("main.main-content").first();
 
-rewriteAttrs(header);
-rewriteAttrs(footer);
+rewriteAttrs(headerWrapper);
+rewriteAttrs(footerSection);
 rewriteAttrs(main);
 
 fs.mkdirSync(path.join(OUT, "extracted"), { recursive: true });
-fs.writeFileSync(path.join(OUT, "extracted", "header.html"), header.html() || "");
-fs.writeFileSync(path.join(OUT, "extracted", "footer.html"), footer.html() || "");
+fs.writeFileSync(path.join(OUT, "extracted", "header-wrapper-class.txt"), headerWrapper.attr("class") || "");
+fs.writeFileSync(path.join(OUT, "extracted", "header.html"), headerWrapper.html() || "");
+fs.writeFileSync(path.join(OUT, "extracted", "footer.html"), footerSection.html() || "");
 fs.writeFileSync(path.join(OUT, "extracted", "main.html"), main.html() || "");
 
 // CSS links (in <head>) pointing to cdn/shop -> collect + rewrite
@@ -103,8 +113,9 @@ fs.writeFileSync(
   JSON.stringify([...assets].map((s) => JSON.parse(s)), null, 2)
 );
 
-console.log("header bytes:", (header.html() || "").length);
-console.log("footer bytes:", (footer.html() || "").length);
+console.log("header wrapper class:", headerWrapper.attr("class"));
+console.log("header bytes:", (headerWrapper.html() || "").length);
+console.log("footer bytes:", (footerSection.html() || "").length);
 console.log("main bytes:", (main.html() || "").length);
 console.log("css links:", cssLinks.length);
 console.log("assets to copy:", assets.size);
